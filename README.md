@@ -87,7 +87,6 @@ VOLTDB_IMAGE=voltactivedata/volt-developer-edition:15.2.0_voltdb \
 
 Excluded from the default build:
 
-- `metrocard` — functionality covered by `fraud-detection`
 - `compound-proc`, `user-hits` — use `VoltCompoundProcedure` (not in public API)
 - `contentionmark` — covered by `voltkv` benchmark
 - `fraud-detection` — requires Apache Kafka infrastructure

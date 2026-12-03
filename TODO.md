@@ -25,7 +25,6 @@
 | callcenter | Yes | Yes |
 | geospatial | Yes | Yes |
 | json-sessions | Yes | Yes |
-| metrocard | Yes | Yes |
 | nbbo | Yes | Yes |
 | positionkeeper | Yes | Yes |
 | simple | Yes | Yes |

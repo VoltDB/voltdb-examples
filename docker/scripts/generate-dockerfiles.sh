@@ -41,7 +41,7 @@ VOLTDB_IMAGE="${VOLTDB_IMAGE:-voltactivedata/volt-developer-edition:15.2.0_voltd
 #   Common extra_envs:
 #   - ARG_STYLE=positional: For apps using positional args (ddos-detection, fraud-tx-detection, simple)
 #   - TARGET_TPS=N: Target transactions per second for positional arg apps
-#   - CSV_LOADS="table:file": Load CSV data after DDL (metrocard loads station data)
+#   - CSV_LOADS="table:file": Load CSV data after DDL
 #   - EXTRA_ARGS="...": Additional arguments passed to benchmark client
 # ============================================================================
 
@@ -49,7 +49,6 @@ APPS="
 voter|voter.client.AsyncBenchmark|src/main/resources/ddl.sql|single|no||no|CONTESTANTS=6,MAX_VOTES=2,EXTRA_ARGS=\"--contestants=6 --maxvotes=2\"
 voltkv|voltkv.AsyncBenchmark|ddl.sql|no_procs|no||no|POOL_SIZE=100000,GET_PUT_RATIO=0.90,EXTRA_ARGS=\"--poolsize=100000 --getputratio=0.90\"
 bank-offers|bankoffers.OfferBenchmark|ddl.sql|single|yes|data/|no|
-metrocard|metrocard.MetroBenchmark|ddl.sql|single|yes|data/|no|CSV_LOADS=\"mc_stations:data/stations.csv\"
 ddos-detection|com.example.voltdb.DdosDetectionApp|src/main/resources/ddl.sql|single|no||yes|ARG_STYLE=positional
 fraud-tx-detection|com.example.voltdb.FraudDetectionApp|src/main/resources/ddl.sql|single|no||yes|ARG_STYLE=positional,TARGET_TPS=1000
 adperformance|adperformance.AdTrackingBenchmark|ddl.sql|single|no||no|

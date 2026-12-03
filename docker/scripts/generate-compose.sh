@@ -12,7 +12,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "$SCRIPT_DIR/../.." && pwd)"
 
 # All apps with Dockerfiles (fraud-detection excluded - requires Kafka)
-APPS="voter voltkv bank-offers metrocard ddos-detection fraud-tx-detection
+APPS="voter voltkv bank-offers ddos-detection fraud-tx-detection
       adperformance callcenter geospatial json-sessions nbbo
       positionkeeper simple uniquedevices windowing"
 

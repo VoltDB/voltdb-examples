@@ -121,24 +121,6 @@ services:
       - voltdb-net
 
   # ==========================================================================
-  # Metrocard Example
-  # ==========================================================================
-  metrocard:
-    build:
-      context: ..
-      dockerfile: metrocard/Dockerfile
-    image: voltdb-example-metrocard:latest
-    container_name: metrocard-client
-    depends_on:
-      voltdb:
-        condition: service_healthy
-    environment:
-      <<: *common-env
-      APP_NAME: metrocard
-    networks:
-      - voltdb-net
-
-  # ==========================================================================
   # DDoS Detection Example
   # ==========================================================================
   ddos-detection:
